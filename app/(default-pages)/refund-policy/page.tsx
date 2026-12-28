@@ -51,28 +51,21 @@ export default function Refund() {
         </p>
         <hr className="my-4" />
         <h1 className="text-2xl font-bold text-slate-800 mb-4">
-          2. Free Trial
-        </h1>
-        <p className="text-slate-500 font-[350]">
-          You can try Tacoza free for 30 days before choosing a paid plan.
-        </p>
-        <hr className="my-4" />
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
-          3. Subscription Fees
+          2. Subscription Fees
         </h1>
         <p className="text-slate-500 font-[350]">
           Unless otherwise stated in writing, fees already paid are non-refundable. We may offer a refund or credit at our discretion in cases of service disruption or other exceptional circumstances.
         </p>
         <hr className="my-4" />
         <h1 className="text-2xl font-bold text-slate-800 mb-4">
-          4. Failed or Duplicate Payments
+          3. Failed or Duplicate Payments
         </h1>
         <p className="text-slate-500 font-[350]">
           If you are charged for a payment that failed, or charged twice for the same plan, we will start a refund to your original payment method within 7 business days of confirming the issue.
         </p>
         <hr className="my-4" />
         <h1 className="text-2xl font-bold text-slate-800 mb-4">
-          5. Contact Us
+          4. Contact Us
         </h1>
         <p className="text-slate-500 font-[350]">
           For refund questions, email us at{" "}

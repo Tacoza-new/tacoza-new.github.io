@@ -2,6 +2,7 @@
 import React from "react";
 import { ContainerScroll } from "@/components/ui/containerScrollAnimation";
 import Image from "next/image";
+import OrderScreen from "@/public/images/app/order.webp";
 
 export function HeroScrollDemo() {
   return (
@@ -18,26 +19,12 @@ export function HeroScrollDemo() {
           </>
         }
       >
-        {/* <img
-          src="https://cdn.dribbble.com/users/428452/screenshots/5675370/okcanimationn800.gif"
-          alt="hero"
-          height={711}
-          width={1248}
-          className="mx-auto rounded-xl object-cover h-full object-left-top"
+        <Image
+          src={OrderScreen}
+          alt="Tacoza point of sale order screen"
+          className="block w-full h-auto rounded-xl"
           draggable={false}
-        /> */}
-        <video
-          width="1248"
-          height="711"
-          preload="none"
-          className="mx-auto rounded-xl object-cover h-full object-left-top"
-          autoPlay
-          muted
-          loop
-        >
-          <source src="/pos.webm" type="video/webm" />
-          Your browser does not support the video tag.
-        </video>
+        />
       </ContainerScroll>
     </div>
   );

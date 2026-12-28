@@ -6,7 +6,7 @@ export const metadata = {
     "Empower your business with Tacoza’s all-in-one solution, built to optimize your ordering process and management.",
 };
 
-export default function Pricing() {
+export default function Contact() {
   return (
     <>
       <section className="relative">
@@ -51,7 +51,7 @@ export default function Pricing() {
         </p>{" "}
         <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">Phone</h1>{" "}
         <p className="text-slate-500 font-[350]">
-          +91-9220642750
+          <a href="tel:+919220642750" className="underline hover:text-rose-500">+91-9220642750</a>
         </p>
       </div>
     </>

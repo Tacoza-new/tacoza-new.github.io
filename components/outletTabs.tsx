@@ -31,7 +31,7 @@ export function TabsDemo() {
           <p className="text-xl font-bold">Food Courts</p>
           <p>
             Speed and efficiency are key in food courts, and Tacoza delivers!
-            With quick order-taking, fast billing, and real-time analytics, you’ll keep queues short and customers happy. 🙂
+            With quick order-taking and fast billing, you’ll keep queues short and customers happy.
           </p>
           <DummyContent image="/images/food_courts.jpg" alt="Food Courts" />
         </div>
@@ -44,26 +44,22 @@ export function TabsDemo() {
         <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
           <p className="text-xl font-bold">Cloud Kitchen</p>
           <p>
-            Manage multiple brands and serve up efficiency without ever opening a dining room. Streamline your delivery
-            operations with Tacoza’s integrated online order management
-            today!{" "}
+            No dining room, no problem. Take takeaway orders, send them to the kitchen and bill them from one screen.
           </p>
           <DummyContent image="/images/cloud_kitchen.png" alt="Cloud Kitchen" />
         </div>
       ),
     },
     {
-      title: "Large Chains",
+      title: "Restaurants",
       value: "content",
       content: (
         <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
-          <p className="text-xl font-bold">Large Chains</p>
+          <p className="text-xl font-bold">Restaurants</p>
           <p>
-            Effortlessly manage multiple outlets with centralized controls,
-            standardized menus, and real-time reporting. Tacoza ensures your
-            brand consistency while scaling operations like a pro.
+            Run the floor from one screen: open tables, send orders to the kitchen, and settle bills without the paper.
           </p>
-          <DummyContent image="/images/large_chain.png" alt="Large Chains" />
+          <DummyContent image="/images/large_chain.png" alt="Restaurant" />
         </div>
       ),
     },
@@ -74,8 +70,7 @@ export function TabsDemo() {
         <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
           <p className="text-xl font-bold">Bakery</p>
           <p>
-            From pre-orders to point-of-sale billing, Tacoza makes it simple to
-            sweeten every customer interaction. Why wait?
+            Fast counter billing, with variants and add-ons for every size and topping.
           </p>
           <DummyContent image="/images/bakery.jpg" alt="Bakery" />
         </div>

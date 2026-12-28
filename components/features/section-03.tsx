@@ -1,6 +1,29 @@
 import Image from "next/image";
 
-import Features from "@/public/images/new/Screenshot from 2025-02-20 23-23-21.png";
+import Tables from "@/public/images/app/tables.webp";
+import Menu from "@/public/images/app/menu.webp";
+import Orders from "@/public/images/app/orders.webp";
+
+const screens = [
+  {
+    title: "Tables",
+    text: "See which tables are free, which are occupied and what each one owes. Tap a table to open its order.",
+    image: Tables,
+    alt: "Tacoza tables screen showing free and occupied tables",
+  },
+  {
+    title: "Menu",
+    text: "Add items, variants and add-ons, set dine-in and takeaway prices, and mark items out of stock. Import your full menu from a CSV file.",
+    image: Menu,
+    alt: "Tacoza menu screen listing items, prices and stock",
+  },
+  {
+    title: "Order history",
+    text: "Every paid bill in one list. Search it, print it again, or edit and cancel with a PIN.",
+    image: Orders,
+    alt: "Tacoza orders screen with a list of paid bills and a receipt",
+  },
+];
 
 export default function Section03() {
   return (
@@ -23,122 +46,26 @@ export default function Section03() {
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="pb-6 pt-12 md:pt-20 flex flex-col space-y-8">
-            {/* Section content */}
-            <div className="relative max-w-xl mx-auto md:max-w-none text-center md:text-left flex flex-col md:flex-row items-center justify-end">
-              {/* Content */}
-              <div className="w-[512px] max-w-full shrink-0 md:order-1">
-                {/* Copy */}
-                <span className="px-4 py-2 border rounded-full border-black">
-                  Seamless Order Management
-                </span>
-                <h2
-                  className="h2 text-3xl my-4"
-                  data-aos="fade-up"
-                  data-aos-anchor="[data-aos-id-3]"
-                  data-aos-delay="100"
+            {screens.map((screen, i) => (
+              <div
+                key={screen.title}
+                className="flex flex-col md:flex-row items-center gap-8 md:gap-12 pb-12"
+              >
+                <div
+                  className={`w-full md:w-1/3 text-center md:text-left ${i % 2 ? "md:order-1" : ""}`}
                 >
-                  Seamless Orders, Satisfied Customers!
-                </h2>
-                <p
-                  className=" text-slate-500 mb-8"
-                  data-aos="fade-up"
-                  data-aos-anchor="[data-aos-id-3]"
-                  data-aos-delay="200"
-                >
-                  Our advanced intuitive system allows orders to flow smoothly
-                  from customers to the kitchen to their table. It helps
-                  restaurants to eliminate delays and errors that can disrupt
-                  their operations. Whether it’s dine-in, takeaway, or delivery,
-                  our platform keeps everything organised. By streamlining the
-                  process, Tacoza not only enhances your team’s productivity but
-                  also ensures your customers enjoy a flawless dining
-                  experience, every time.{" "}
-                </p>
-
-                <ul
-                  className="inline-flex flex-col text-slate-500 space-y-2 mb-4"
-                  data-aos="fade-up"
-                  data-aos-anchor="[data-aos-id-2]"
-                  data-aos-delay="300"
-                >
-                  <li className="flex items-center">
-                    <svg
-                      className="shrink-0 mr-3"
-                      width="20"
-                      height="20"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        className="fill-rose-100"
-                        cx="10"
-                        cy="10"
-                        r="10"
-                      />
-                      <path
-                        className="fill-rose-500"
-                        d="M15.335 7.933 14.87 7c-4.025 1.167-6.067 3.733-6.067 3.733l-1.867-1.4-.933.934L8.802 14c2.158-4.025 6.533-6.067 6.533-6.067Z"
-                      />
-                    </svg>
-                    <span>Error-Free Ordering</span>
-                  </li>
-                  <li className="flex items-center">
-                    <svg
-                      className="shrink-0 mr-3"
-                      width="20"
-                      height="20"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        className="fill-rose-100"
-                        cx="10"
-                        cy="10"
-                        r="10"
-                      />
-                      <path
-                        className="fill-rose-500"
-                        d="M15.335 7.933 14.87 7c-4.025 1.167-6.067 3.733-6.067 3.733l-1.867-1.4-.933.934L8.802 14c2.158-4.025 6.533-6.067 6.533-6.067Z"
-                      />
-                    </svg>
-                    <span>Multi-Channel Support</span>
-                  </li>
-                  <li className="flex items-center">
-                    <svg
-                      className="shrink-0 mr-3"
-                      width="20"
-                      height="20"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        className="fill-rose-100"
-                        cx="10"
-                        cy="10"
-                        r="10"
-                      />
-                      <path
-                        className="fill-rose-500"
-                        d="M15.335 7.933 14.87 7c-4.025 1.167-6.067 3.733-6.067 3.733l-1.867-1.4-.933.934L8.802 14c2.158-4.025 6.533-6.067 6.533-6.067Z"
-                      />
-                    </svg>
-                    <span>Real-Time Updates</span>
-                  </li>
-                </ul>
-              </div>
-
-              {/* Image */}
-              <div className="w-full max-w-sm md:max-w-none md:mr-8 mt-8 md:mt-0">
-                <div className="relative -mx-8 md:mx-0">
+                  <h3 className="h3 text-slate-800 mb-3">{screen.title}</h3>
+                  <p className="text-lg text-slate-500">{screen.text}</p>
+                </div>
+                <div className="w-full md:w-2/3">
                   <Image
-                    src={Features}
-                    className="md:max-w-none"
-                    width={496}
-                    height={496}
-                    alt="Features 03"
-                    data-aos="fade-up"
-                    data-aos-anchor="[data-aos-id-3]"
+                    src={screen.image}
+                    alt={screen.alt}
+                    className="w-full h-auto rounded-xl shadow-2xl ring-1 ring-black/10"
                   />
                 </div>
               </div>
-            </div>
+            ))}
           </div>
         </div>
       </div>

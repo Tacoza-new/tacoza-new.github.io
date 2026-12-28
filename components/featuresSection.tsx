@@ -15,7 +15,7 @@ export function FeaturesSectionDemo() {
     {
       title: "Built for restaurants",
       description:
-        "Built for any type of food outlet, from small cafes to large chains.",
+        "For cafes, restaurants, bakeries, bars and food courts.",
       icon: <IconTerminal2 />,
     },
     {
@@ -25,19 +25,19 @@ export function FeaturesSectionDemo() {
       icon: <IconEaseInOut />,
     },
     {
-      title: "Simple pricing",
+      title: "Takes every payment",
       description:
-        "₹7,999 a year per outlet, after a 30-day free trial.",
+        "Cash, card and UPI, or a mix of them on one bill.",
       icon: <IconCurrencyDollar />,
     },
     {
-      title: "Cloud dashboard",
-      description: "See how your outlet is doing from wherever you are.",
+      title: "Owner dashboard",
+      description: "Manage your outlet on the web from wherever you are.",
       icon: <IconCloud />,
     },
     {
-      title: "One outlet or many",
-      description: "Start with a single outlet and add more as you grow.",
+      title: "Table management",
+      description: "See free and occupied tables at a glance.",
       icon: <IconRouteAltLeft />,
     },
     {
@@ -48,7 +48,7 @@ export function FeaturesSectionDemo() {
     },
     {
       title: "Simple to start",
-      description: "Register your outlet online and we will help you get set up.",
+      description: "Book a demo and we will help you get set up.",
       icon: <IconAdjustmentsBolt />,
     },
     {

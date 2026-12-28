@@ -28,7 +28,7 @@ export default function Header() {
                   className="btn-sm inline-flex items-center text-slate-100 bg-stone-800 hover:bg-stone-900 group shadow-sm"
                   href="/apply"
                 >
-                  Get Started
+                  Book a demo
                   <span className="tracking-normal text-rose-400 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-2">
                     <svg
                       className="fill-current"

@@ -33,9 +33,9 @@ export default function Section01() {
                   </g>
                 </svg>
               </div>
-              <h4 className="text-xl font-bold mb-1">QR-Based Ordering</h4>
+              <h4 className="text-xl font-bold mb-1">Billing and KOT</h4>
               <p className="text-slate-500">
-              Streamlined digital ordering that reduces service time and improves order accuracy. Customers order directly from their table, minimizing wait times and staff workload.              </p>
+              Take the order, send it to the kitchen and print the bill. Accept cash, card or UPI, or split one bill across them.              </p>
             </div>
 
             {/* 2nd item */}
@@ -66,9 +66,9 @@ export default function Section01() {
                   </g>
                 </svg>
               </div>
-              <h4 className="text-xl font-bold mb-1">Analytics Dashboard</h4>
+              <h4 className="text-xl font-bold mb-1">Owner Dashboard</h4>
               <p className="text-slate-500">
-              Comprehensive business intelligence platform providing real-time insights into sales performance, customer behavior, and operational efficiency metrics.</p>
+              Sign in on the web to manage your restaurant, even when you are not at the counter.</p>
             </div>
 
             {/* 3rd item */}
@@ -98,9 +98,9 @@ export default function Section01() {
                   </g>
                 </svg>
               </div>
-              <h4 className="text-xl font-bold mb-1">Order Management</h4>
+              <h4 className="text-xl font-bold mb-1">Order History</h4>
               <p className="text-slate-500">
-              Track every order from the table to the bill, with real-time status updates for dine-in, takeaway and delivery.               </p>
+              Find any past bill by number, table or amount. Open it, print it again or correct it.               </p>
             </div>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import CardsIllustration from "@/public/images/cards-illustration.svg";
-import Features from "@/public/images/new/qrCTA.png";
+import Features from "@/public/images/app/payment.webp";
 
 export default function Section02() {
   return (
@@ -17,7 +17,7 @@ export default function Section02() {
             {/* Section content */}
             <div className="relative max-w-xl mx-auto md:max-w-none text-center md:text-left">
               {/* Content */}
-              <div className="md:max-w-lg">
+              <div className="md:max-w-md">
                 {/* Copy */}
                 <h2
                   className="h2 text-white mb-4"
@@ -25,9 +25,9 @@ export default function Section02() {
                   data-aos-anchor="[data-aos-id-2]"
                   data-aos-delay="100"
                 >
-                  Smart Ordering,
+                  Quick billing,
                   <br />
-                  QR on table.
+                  every way they pay.
                 </h2>
                 <p
                   className="text-lg text-slate-400 mb-8"
@@ -35,10 +35,7 @@ export default function Section02() {
                   data-aos-anchor="[data-aos-id-2]"
                   data-aos-delay="200"
                 >
-                  Tacoza offers a robust, customizable dashboard that adapts to
-                  your needs. Whether you run a cafe, bar, food truck, or
-                  full-service restaurant, our system supports real-time order
-                  management, billing, and sales reporting.
+                  Open the table, check the bill and take payment. Cash, card and UPI are on the same screen, and the bill is saved to your order history.
                 </p>
 
                 <ul
@@ -65,7 +62,7 @@ export default function Section02() {
                         d="M15.335 7.933 14.87 7c-4.025 1.167-6.067 3.733-6.067 3.733l-1.867-1.4-.933.934L8.802 14c2.158-4.025 6.533-6.067 6.533-6.067Z"
                       />
                     </svg>
-                    <span>Integrated POS System</span>
+                    <span>Split a bill across cash, card and UPI</span>
                   </li>
                   <li className="flex items-center">
                     <svg
@@ -85,7 +82,7 @@ export default function Section02() {
                         d="M15.335 7.933 14.87 7c-4.025 1.167-6.067 3.733-6.067 3.733l-1.867-1.4-.933.934L8.802 14c2.158-4.025 6.533-6.067 6.533-6.067Z"
                       />
                     </svg>
-                    <span>Real-time Analytics and Tracking</span>
+                    <span>Discounts and charges on the bill</span>
                   </li>
                 </ul>
 
@@ -101,7 +98,7 @@ export default function Section02() {
                       className="btn-sm inline-flex items-center text-rose-50 bg-rose-500 hover:bg-rose-600 group shadow-sm"
                       href="apply"
                     >
-                      Get Your Dashboard
+                      Book a demo
                       <span className="tracking-normal text-white-300 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-2">
                         <svg
                           className="fill-current"
@@ -120,7 +117,7 @@ export default function Section02() {
 
               {/* Image */}
               <div className="md:absolute -right-6 -top-16 -mb-12 mt-8 md:mb-0">
-                <div className="relative -mx-16 md:mx-0">
+                <div className="relative">
                   <Image
                     className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 mt-16 md:mt-0 pointer-events-none -z-10 max-w-none mix-blend-lighten"
                     src={CardsIllustration}
@@ -130,9 +127,8 @@ export default function Section02() {
                   <div data-aos="fade-up" data-aos-anchor="[data-aos-id-2]">
                     <Image
                       src={Features}
-                      className="md:max-w-none"
-                      width={600}
-                      alt="QR on Table"
+                      className="w-full md:w-[600px] md:max-w-none h-auto rounded-xl shadow-2xl"
+                      alt="Tacoza payment screen with cash, card and UPI options"
                       draggable={false}
                     />
                   </div>

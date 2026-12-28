@@ -24,12 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.8,
         },
         {
-            url: 'https://tacoza.com/pricing',
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.8,
-        },
-        {
             url: 'https://tacoza.com/terms',
             lastModified: new Date(),
             changeFrequency: 'monthly',

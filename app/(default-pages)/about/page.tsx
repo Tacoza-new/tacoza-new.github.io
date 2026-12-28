@@ -60,23 +60,18 @@ export default function About() {
           solution that merges convenience and efficiency.
         </p>{" "}
         <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">What We Offer</h1>{" "}
-        <h3 className="text-xl font-semibold text-slate-700">- Streamlined Ordering with QR Codes</h3>{" "}
+        <h3 className="text-xl font-semibold text-slate-700">- Point of Sale and Billing</h3>{" "}
         <p className="text-slate-500 font-[350]">
-          Customers can scan, browse, and place orders without waiting for
-          service. Our system enhances convenience and speeds up the ordering
-          process.
+          Take orders, send them to the kitchen, and bill in cash, card or UPI from one screen.
         </p>{" "}
-        <h3 className="text-xl font-semibold text-slate-700">- Advanced Dashboard for Business Owners</h3>{" "}
+        <h3 className="text-xl font-semibold text-slate-700">- Dashboard for Owners</h3>{" "}
         <p className="text-slate-500 font-[350]">
-          With a powerful dashboard, restaurant owners can track orders, see daily sales, manage menus and tables, and run their POS—all from one interface.
+          Owners can manage their restaurant on the web, with menus, tables and order history in one place.
         </p>{" "}
         <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">Why Tacoza?</h1>{" "}
         <p className="text-slate-500 font-[350]">
           At Tacoza, we prioritize ease of use, scalability, and efficiency.
-          Whether you manage a single cafe or a chain of restaurants, our
-          solution adapts to your business needs. From real-time data to
-          customizable dashboards, Tacoza empowers you with tools designed for
-          today’s fast-moving hospitality industry.
+          Tacoza gives you tools designed for how restaurants work every day.
         </p>{" "}
         <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">Our Values</h1>{" "}
         <h3 className="text-xl font-semibold text-slate-700">- Customer Focus</h3>{" "}

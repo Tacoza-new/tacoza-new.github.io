@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Illustration from "@/public/images/hero-illustration.svg";
-import HeroImage from "@/public/images/new/hero-bg-1.png";
+import HeroImage from "@/public/images/app/order.webp";
 import { FlipWords } from "./ui/flip-words";
 
 export default function Hero() {
@@ -34,11 +34,7 @@ export default function Hero() {
                 data-aos="fade-up"
                 data-aos-delay="200"
               >
-                Meet Tacoza – the comprehensive restaurant management platform
-                built for operators who understand that efficiency drives
-                profitability. From independent establishments to multi-location
-                enterprises, we deliver the operational intelligence you need to
-                scale systematically.
+                Tacoza is a point of sale for restaurants. Take orders, send them to the kitchen, manage tables and bill customers, all from one screen.
                 <br className="hidden md:block" />
               </p>
 
@@ -53,7 +49,7 @@ export default function Hero() {
                     className="btn-sm w-full inline-flex items-center text-slate-100 bg-stone-800 hover:bg-stone-900 group shadow-sm"
                     href="/apply"
                   >
-                    Begin Implementation
+                    Book a demo
                     <span className="tracking-normal text-rose-400 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-2">
                       <svg
                         className="fill-current"
@@ -72,15 +68,15 @@ export default function Hero() {
                     href="#capabilities"
                     // scroll={true}
                   >
-                    View Capabilities
+                    See features
                   </Link>
                 </div>
               </div>
             </div>
 
             {/* Image */}
-            <div className="max-w-sm mx-auto md:max-w-none md:absolute md:left-[600px] md:top-0 -mb-12 md:-mt-12 md:mb-0">
-              <div className="relative -ml-3 -mr-24 md:mx-0">
+            <div className="max-w-sm mx-auto md:max-w-none md:absolute md:left-[600px] md:top-0 -mb-4 md:mt-0 md:mb-0">
+              <div className="relative">
                 <Image
                   className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 mt-16 md:mt-0 pointer-events-none -z-10 max-w-none mix-blend-lighten"
                   src={Illustration}
@@ -90,10 +86,9 @@ export default function Hero() {
                 />
                 <Image
                   src={HeroImage}
-                  className="md:max-w-none"
-                  width="620"
-                  height="620"
-                  alt="Restaurant management system dashboard"
+                  priority
+                  className="w-full md:w-[640px] md:max-w-none h-auto rounded-xl shadow-2xl ring-1 ring-black/10"
+                  alt="Tacoza order screen with the menu on the left and a table's order on the right"
                   data-aos="fade-up"
                 />
               </div>

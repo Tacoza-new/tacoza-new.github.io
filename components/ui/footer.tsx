@@ -61,17 +61,9 @@ export default function Footer() {
               <li>
                 <a
                   className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
-                  href="/pricing"
-                >
-                  Pricing
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
                   href="/apply"
                 >
-                  Register Outlet
+                  Book a demo
                 </a>
               </li>
               {/* <li>

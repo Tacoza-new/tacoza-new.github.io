@@ -12,7 +12,7 @@ import Section02 from "@/components/section-02";
 
 import Section05 from "@/components/section-05";
 import Section06 from "@/components/section-06";
-import Section07 from "@/components/section-07";
+import ContactSupport from "@/components/contact-support";
 import Faqs from "@/components/faqs";
 import Cta from "@/components/cta";
 import { FeaturesSectionDemo } from "@/components/featuresSection";
@@ -34,7 +34,7 @@ export default function Home() {
       <TabsDemo />
       {/* <Section05 /> */}
       {/* <Section06 /> */}
-      <Section07 />
+      <ContactSupport />
 
       {/* <Faqs /> */}
       <Cta />
