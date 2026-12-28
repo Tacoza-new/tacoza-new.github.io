@@ -4,19 +4,18 @@ export default function Section01() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-28 md:pb-20">
           {/* Items */}
-          <div className="max-w-sm mx-auto grid gap-12 md:grid-cols-3 md:-mx-9 md:gap-0 items-start md:max-w-none">
+          <div className="max-w-sm mx-auto grid gap-10 md:grid-cols-3 md:gap-0 items-start md:max-w-none">
 
             {/* 1st item */}
             <div
-              className="relative md:px-9 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-16 after:bg-slate-200 last:after:hidden"
-              data-aos="fade-up"
+              className="relative md:px-6 lg:px-9 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-16 after:bg-slate-200 last:after:hidden" data-fade
             >
               <div className="mb-3">
                 <svg width="56" height="56" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="a">
                       <stop stopColor="red" offset="0%" />
-                      <stop stopColor="rose" offset="100%" />
+                      <stop stopColor="black" offset="100%" />
                     </linearGradient>
                   </defs>
                   <g fillRule="nonzero" fill="none">
@@ -33,16 +32,14 @@ export default function Section01() {
                   </g>
                 </svg>
               </div>
-              <h4 className="text-xl font-bold mb-1">Billing and KOT</h4>
+              <h2 className="text-xl font-bold mb-1">Billing and KOT</h2>
               <p className="text-slate-500">
               Take the order, send it to the kitchen and print the bill. Accept cash, card or UPI, or split one bill across them.              </p>
             </div>
 
             {/* 2nd item */}
             <div
-              className="relative md:px-9 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-16 after:bg-slate-200 last:after:hidden"
-              data-aos="fade-up"
-              data-aos-delay="100"
+              className="relative md:px-6 lg:px-9 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-16 after:bg-slate-200 last:after:hidden" data-fade
             >
               <div className="mb-3">
                 <svg width="56" height="56" xmlns="http://www.w3.org/2000/svg">
@@ -66,16 +63,14 @@ export default function Section01() {
                   </g>
                 </svg>
               </div>
-              <h4 className="text-xl font-bold mb-1">Owner Dashboard</h4>
+              <h2 className="text-xl font-bold mb-1">Owner Dashboard</h2>
               <p className="text-slate-500">
               Sign in on the web to manage your restaurant, even when you are not at the counter.</p>
             </div>
 
             {/* 3rd item */}
             <div
-              className="relative md:px-9 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-16 after:bg-slate-200 last:after:hidden"
-              data-aos="fade-up"
-              data-aos-delay="200"
+              className="relative md:px-6 lg:px-9 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-16 after:bg-slate-200 last:after:hidden" data-fade
             >
               <div className="mb-3">
                 <svg width="56" height="56" xmlns="http://www.w3.org/2000/svg">
@@ -98,7 +93,7 @@ export default function Section01() {
                   </g>
                 </svg>
               </div>
-              <h4 className="text-xl font-bold mb-1">Order History</h4>
+              <h2 className="text-xl font-bold mb-1">Order History</h2>
               <p className="text-slate-500">
               Find any past bill by number, table or amount. Open it, print it again or correct it.               </p>
             </div>

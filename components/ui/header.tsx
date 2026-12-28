@@ -14,7 +14,9 @@ export default function Header() {
                 src="/images/logo.png"
                 alt="tacoza"
                 width={150}
-                height={50}
+                height={39}
+                priority
+                className="w-28 sm:w-[150px] h-auto"
               />
             </Link>
           </div>
@@ -22,7 +24,7 @@ export default function Header() {
           {/* Desktop navigation */}
           <nav className="flex grow">
             {/* Desktop sign in links */}
-            <ul className="flex grow justify-end flex-wrap items-center">
+            <ul className="flex grow justify-end items-center">
               <li className="ml-3">
                 <Link
                   className="btn-sm inline-flex items-center text-slate-100 bg-stone-800 hover:bg-stone-900 group shadow-sm"

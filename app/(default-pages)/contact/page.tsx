@@ -13,7 +13,7 @@ export default function Contact() {
       <section className="relative">
         {/* Bg */}
         <div
-          className="absolute inset-0 rounded-bl-[100px] mb-16 md:mb-0 bg-gradient-to-tr from-rose-600 to-rose-500 pointer-events-none -z-10"
+          className="absolute inset-0 rounded-bl-[100px] mb-16 md:mb-0 bg-gradient-to-tr from-rose-700 to-rose-600 pointer-events-none -z-10"
           aria-hidden="true"
         />
 
@@ -25,16 +25,12 @@ export default function Contact() {
               <div className="md:w-[600px]">
                 {/* Copy */}
                 <h1
-                  className="h1 text-white mb-6"
-                  data-aos="fade-up"
-                  data-aos-delay="100"
+                  className="h1 text-white mb-6" data-rise
                 >
                   Contact Us
                 </h1>
                 <p
-                  className="text-lg text-rose-200 mb-8"
-                  data-aos="fade-up"
-                  data-aos-delay="200"
+                  className="text-lg text-white mb-8" data-rise
                 >
                   Empower your business with Tacoza’s all-in-one solution,{" "}
                   <br className="hidden md:block" /> built to optimize your
@@ -46,15 +42,15 @@ export default function Contact() {
         </div>
       </section>
       <div className="max-w-6xl mx-auto mb-12 md:mt-12 p-4 sm:px-6">
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">Email</h1>{" "}
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">Email</h2>{" "}
         <p className="text-slate-500 font-[350]">
           <a href="mailto:support@tacoza.com" className="underline hover:text-rose-500">support@tacoza.com</a>
         </p>{" "}
-        <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">Phone</h1>{" "}
+        <hr className="my-4" /> <h2 className="text-2xl font-bold text-slate-800 mb-4">Phone</h2>{" "}
         <p className="text-slate-500 font-[350]">
           <a href="tel:+919220642750" className="underline hover:text-rose-500">+91-9220642750</a>
         </p>{" "}
-        <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">Registered office</h1>{" "}
+        <hr className="my-4" /> <h2 className="text-2xl font-bold text-slate-800 mb-4">Registered office</h2>{" "}
         <address className="not-italic text-slate-500 font-[350]">
           {company.legalName}
           {company.address.map((line) => (

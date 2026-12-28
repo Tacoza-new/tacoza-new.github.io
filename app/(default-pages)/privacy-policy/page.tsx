@@ -12,7 +12,7 @@ export default function Privacy() {
       <section className="relative">
         {/* Bg */}
         <div
-          className="absolute inset-0 rounded-bl-[100px] mb-16 md:mb-0 bg-gradient-to-tr from-rose-600 to-rose-500 pointer-events-none -z-10"
+          className="absolute inset-0 rounded-bl-[100px] mb-16 md:mb-0 bg-gradient-to-tr from-rose-700 to-rose-600 pointer-events-none -z-10"
           aria-hidden="true"
         />
 
@@ -24,16 +24,12 @@ export default function Privacy() {
               <div className="md:w-[600px]">
                 {/* Copy */}
                 <h1
-                  className="h1 text-white mb-6"
-                  data-aos="fade-up"
-                  data-aos-delay="100"
+                  className="h1 text-white mb-6" data-rise
                 >
                   Privacy Policy
                 </h1>
                 <p
-                  className="text-lg text-rose-200 mb-8"
-                  data-aos="fade-up"
-                  data-aos-delay="200"
+                  className="text-lg text-white mb-8" data-rise
                 >
                   Empower your business with Tacoza’s all-in-one solution,{" "}
                   <br className="hidden md:block" /> built to optimize your
@@ -46,7 +42,7 @@ export default function Privacy() {
       </section>
       <div className="max-w-6xl mx-auto mb-12 md:mt-12 p-4 sm:px-6">
         <CompanyDefinition />
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">Introduction</h1>{" "}
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">Introduction</h2>{" "}
         <p className="text-slate-500 font-[350]">
           At Tacoza, we are committed to protecting your privacy. This Privacy
           Policy outlines how we collect, use, and safeguard your personal data
@@ -56,9 +52,9 @@ export default function Privacy() {
           to ensuring the security and confidentiality of your data.
         </p>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           1. Data We Collect
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           To provide you with the best possible experience on Tacoza, we may
           collect various types of data from you. This includes:
@@ -90,9 +86,9 @@ export default function Privacy() {
           <li>Time spent on our platform</li>{" "}
         </ul>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           2. How We Use Your Data
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           Tacoza uses your data to provide, improve, and personalize our
           services. Below are the ways in which we utilize the information we
@@ -139,9 +135,9 @@ export default function Privacy() {
           authorities.
         </p>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           3. Sharing Your Information
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           We take your privacy seriously and only share your information with
           third parties in the following circumstances:
@@ -175,9 +171,9 @@ export default function Privacy() {
           your data becomes subject to a different privacy policy.
         </p>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           4. Data Security
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           We take the security of your data seriously. Tacoza implements various
           security measures, including encryption, firewalls, and secure
@@ -202,9 +198,9 @@ export default function Privacy() {
           you suspect any unauthorized use of your account.
         </p>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           5. Data Retention
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           We will retain your personal data only for as long as is necessary for
           the purposes outlined in this Privacy Policy. In some cases, we may
@@ -221,9 +217,9 @@ export default function Privacy() {
           we are required to retain it for legal reasons.
         </p>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           6. Cookies and Tracking Technologies
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           Tacoza uses cookies and similar technologies to enhance your browsing
           experience. These technologies help us understand user behavior and
@@ -259,9 +255,9 @@ export default function Privacy() {
           features of our platform.
         </p>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           7. Your Rights
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           Depending on your location, you may have certain rights regarding your
           personal data. These rights may include:
@@ -288,9 +284,9 @@ export default function Privacy() {
           .
         </p>{" "}
         <hr className="my-4" />{" "}
-        <h1 className="text-2xl font-bold text-slate-800 mb-4">
+        <h2 className="text-2xl font-bold text-slate-800 mb-4">
           8. Changes to This Privacy Policy
-        </h1>{" "}
+        </h2>{" "}
         <p className="text-slate-500 font-[350]">
           We may update this Privacy Policy from time to time to reflect changes
           in our practices or applicable laws. Any updates will be posted on

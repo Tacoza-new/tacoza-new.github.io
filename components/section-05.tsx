@@ -17,14 +17,14 @@ export default function Section05() {
             {/* Section content */}
             <div className="relative max-w-xl mx-auto md:max-w-none text-center md:text-left">
               {/* Section header */}
-              <div className="md:max-w-3xl mb-12 md:mb-20" data-aos="fade-up">
+              <div className="md:max-w-3xl mb-12 md:mb-20">
                 <h2 className="h2 text-white mb-4">Skip the queues and order super Fast.</h2>
                 <p className="text-lg text-rose-200 mb-8">
                 Say goodbye to long wait times and enjoy a hassle-free dining experience. Order your favorite food in seconds and enjoy it at your table.</p>
               </div>
 
               {/* Image */}
-              <div className="flex justify-center mb-6" data-aos="fade-up" data-aos-delay="100">
+              <div className="flex justify-center mb-6">
                 <div className="relative">
                   <Image
                     className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 pointer-events-none -z-10 max-w-none mix-blend-lighten"
@@ -39,8 +39,6 @@ export default function Section05() {
               {/* Items */}
               <div
                 className="max-w-sm mx-auto grid gap-12 md:grid-cols-3 md:-mx-9 md:gap-0 items-start md:max-w-none text-left"
-                data-aos="fade-up"
-                data-aos-delay="200"
               >
                 {/* 1st item */}
                 <div className="relative md:px-9 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-16 after:bg-rose-400 last:after:hidden">

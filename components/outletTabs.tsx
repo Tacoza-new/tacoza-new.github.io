@@ -1,106 +1,66 @@
-"use client";
-
 import { Tabs } from "./ui/tabs";
+import ResponsiveImage from "./responsive-image";
+
+const outlets = [
+  {
+    title: "Fine Dine and Bars",
+    value: "fine-dine",
+    text: "Elevate your guests' experience with seamless table management, custom menu options, and flawless billing.",
+    image: "app/tables",
+    alt: "Tacoza tables screen for a dine-in restaurant",
+  },
+  {
+    title: "Food Courts",
+    value: "food-courts",
+    text: "Speed and efficiency are key in food courts, and Tacoza delivers! With quick order-taking and fast billing, you’ll keep queues short and customers happy.",
+    image: "outlets/food_courts",
+    alt: "A busy food court",
+  },
+  {
+    title: "Cloud Kitchen",
+    value: "cloud-kitchen",
+    text: "No dining room, no problem. Take takeaway orders, send them to the kitchen and bill them from one screen.",
+    image: "outlets/cloud_kitchen",
+    alt: "Staff at work in a cloud kitchen",
+  },
+  {
+    title: "Restaurants",
+    value: "restaurants",
+    text: "Run the floor from one screen: open tables, send orders to the kitchen, and settle bills without the paper.",
+    image: "outlets/large_chain",
+    alt: "A restaurant",
+  },
+  {
+    title: "Bakery",
+    value: "bakery",
+    text: "Fast counter billing, with variants and add-ons for every size and topping.",
+    image: "outlets/bakery",
+    alt: "A bakery counter",
+  },
+];
 
 export function TabsDemo() {
-  const tabs = [
-    {
-      title: "Fine Dine and Bars",
-      value: "product",
-      content: (
-        <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
-          <p className="text-xl font-bold">Fine Dine and Bars</p>
-          <p>
-            Elevate your guests' experience with seamless table management,
-            custom menu options, and flawless billing. We ensure your service is
-            as refined as your cuisine and cocktails, which always impresses
-            your patrons.
-          </p>
-          <DummyContent
-            image="https://luxebook.in/wp-content/uploads/2022/07/IsqLiving-2983-copy-scaled.jpg"
-            alt="Fine Dine and Bars"
-          />
-        </div>
-      ),
-    },
-    {
-      title: "Food Courts",
-      value: "services",
-      content: (
-        <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
-          <p className="text-xl font-bold">Food Courts</p>
-          <p>
-            Speed and efficiency are key in food courts, and Tacoza delivers!
-            With quick order-taking and fast billing, you’ll keep queues short and customers happy.
-          </p>
-          <DummyContent image="/images/food_courts.jpg" alt="Food Courts" />
-        </div>
-      ),
-    },
-    {
-      title: "Cloud Kitchen",
-      value: "playground",
-      content: (
-        <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
-          <p className="text-xl font-bold">Cloud Kitchen</p>
-          <p>
-            No dining room, no problem. Take takeaway orders, send them to the kitchen and bill them from one screen.
-          </p>
-          <DummyContent image="/images/cloud_kitchen.png" alt="Cloud Kitchen" />
-        </div>
-      ),
-    },
-    {
-      title: "Restaurants",
-      value: "content",
-      content: (
-        <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
-          <p className="text-xl font-bold">Restaurants</p>
-          <p>
-            Run the floor from one screen: open tables, send orders to the kitchen, and settle bills without the paper.
-          </p>
-          <DummyContent image="/images/large_chain.png" alt="Restaurant" />
-        </div>
-      ),
-    },
-    {
-      title: "Bakery",
-      value: "random",
-      content: (
-        <div className="w-full overflow-hidden relative h-full rounded-2xl p-10 text-white bg-gradient-to-br from-rose-500 to-rose-700">
-          <p className="text-xl font-bold">Bakery</p>
-          <p>
-            Fast counter billing, with variants and add-ons for every size and topping.
-          </p>
-          <DummyContent image="/images/bakery.jpg" alt="Bakery" />
-        </div>
-      ),
-    },
-  ];
-
   return (
-    <div className="h-[20rem] md:h-[40rem] [perspective:1000px] relative b flex flex-col max-w-5xl mx-auto w-full  items-start justify-start my-40">
-      <h1 className="text-xl md:text-4xl font-bold mb-4">
-        Perfect For Any Restaurant Types
-      </h1>
-      <Tabs tabs={tabs} />
-    </div>
+    <section className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-20">
+      <h2 className="text-2xl md:text-4xl font-bold mb-6">Perfect For Any Restaurant Types</h2>
+      <Tabs
+        tabs={outlets.map((o) => ({
+          title: o.title,
+          value: o.value,
+          content: (
+            <div className="rounded-2xl overflow-hidden p-5 pb-0 sm:p-10 sm:pb-0 text-white bg-gradient-to-br from-rose-600 to-rose-700">
+              <h3 className="text-xl font-bold mb-1">{o.title}</h3>
+              <p className="mb-6">{o.text}</p>
+              <ResponsiveImage
+                name={o.image}
+                alt={o.alt}
+                sizes="(min-width: 1024px) 900px, 90vw"
+                className="w-full aspect-[2/1] object-cover object-top rounded-t-xl"
+              />
+            </div>
+          ),
+        }))}
+      />
+    </section>
   );
 }
-
-type DummyContentProps = {
-  image: string;
-  alt?: string;
-};
-
-const DummyContent = ({ image, alt }: DummyContentProps) => {
-  return (
-    <img
-      src={image}
-      alt={alt || "Restaurant Image"}
-      width="1000"
-      height="1000"
-      className="object-cover object-center h-[60%] md:h-[90%] absolute -bottom-24 inset-x-0 w-[90%] rounded-xl mx-auto"
-    />
-  );
-};

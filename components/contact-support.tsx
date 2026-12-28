@@ -11,7 +11,7 @@ export default function ContactSupport() {
         </p>
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4 mb-8">
           <Link
-            className="btn-sm inline-flex items-center text-rose-50 bg-rose-500 hover:bg-rose-600 shadow-sm"
+            className="btn-sm inline-flex items-center text-white bg-rose-600 hover:bg-rose-700 shadow-sm"
             href="/apply"
           >
             Book a demo

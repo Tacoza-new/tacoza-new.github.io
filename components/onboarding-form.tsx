@@ -224,7 +224,7 @@ export default function OnboardingForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="btn w-full mt-6 rounded-lg bg-rose-500 px-6 py-3 font-medium text-white transition-colors hover:bg-rose-600 disabled:cursor-not-allowed disabled:opacity-60"
+        className="btn w-full mt-6 rounded-lg bg-rose-600 px-6 py-3 font-medium text-white transition-colors hover:bg-rose-700 disabled:cursor-not-allowed disabled:opacity-60"
       >
         {submitting ? "Sending…" : "Apply"}
       </button>

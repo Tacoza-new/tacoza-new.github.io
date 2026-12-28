@@ -131,7 +131,7 @@ export default function TrayPage() {
       {/* ── Hero ── */}
       <section className="relative">
         <div
-          className="absolute inset-0 rounded-bl-[100px] mb-16 md:mb-0 bg-gradient-to-tr from-rose-600 to-rose-500 pointer-events-none -z-10"
+          className="absolute inset-0 rounded-bl-[100px] mb-16 md:mb-0 bg-gradient-to-tr from-rose-700 to-rose-600 pointer-events-none -z-10"
           aria-hidden="true"
         />
         <div className="max-w-6xl min-h-[55vh] md:min-h-[35vh] mx-auto px-4 sm:px-6">
@@ -140,22 +140,20 @@ export default function TrayPage() {
               <div className="md:w-[680px]">
                 <div
                   className="inline-flex items-center gap-2 bg-rose-700/40 text-rose-100 text-sm font-medium px-3 py-1 rounded-full mb-5"
-                  data-aos="fade-up"
+                  data-fade
                 >
                   <span className="w-2 h-2 rounded-full bg-rose-200 inline-block" />
                   Free for all Tacoza restaurants
                 </div>
                 <h1
                   className="h1 text-white mb-5"
-                  data-aos="fade-up"
-                  data-aos-delay="100"
+                  data-fade
                 >
                   Print bills directly from your browser
                 </h1>
                 <p
                   className="text-lg text-rose-100 mb-8 leading-relaxed"
-                  data-aos="fade-up"
-                  data-aos-delay="200"
+                  data-fade
                 >
                   Tacoza Tray is a small app you install once on your computer.
                   It connects your thermal printer to Tacoza — so every order
@@ -163,8 +161,7 @@ export default function TrayPage() {
                 </p>
                 <div
                   className="flex flex-wrap gap-3"
-                  data-aos="fade-up"
-                  data-aos-delay="300"
+                  data-fade
                 >
                   <a
                     href={`${GH_RELEASE}/Tacoza-Tray-Setup-${VERSION}.exe`}
@@ -185,7 +182,7 @@ export default function TrayPage() {
                     Download for Mac
                   </a>
                 </div>
-                <p className="text-rose-200 text-sm mt-4" data-aos="fade-up" data-aos-delay="400">
+                <p className="text-white text-sm mt-4" data-fade>
                   Version {VERSION} &nbsp;·&nbsp; Windows 10/11 &nbsp;·&nbsp; macOS 12+ &nbsp;·&nbsp; Free
                 </p>
               </div>
@@ -196,7 +193,7 @@ export default function TrayPage() {
 
       {/* ── How it works ── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24">
-        <div className="text-center mb-14" data-aos="fade-up">
+        <div className="text-center mb-14" data-fade>
           <h2 className="h2 text-slate-800 mb-4">Set up in 3 simple steps</h2>
           <p className="text-slate-500 text-lg max-w-xl mx-auto">
             No technical knowledge needed. If you can install WhatsApp, you can set up Tacoza Tray.
@@ -207,10 +204,9 @@ export default function TrayPage() {
             <div
               key={step.number}
               className="relative bg-white rounded-2xl border border-slate-100 shadow-sm p-8"
-              data-aos="fade-up"
-              data-aos-delay={i * 100}
+              data-fade
             >
-              <div className="w-12 h-12 rounded-full bg-rose-500 text-white text-xl font-bold flex items-center justify-center mb-5">
+              <div className="w-12 h-12 rounded-full bg-rose-600 text-white text-xl font-bold flex items-center justify-center mb-5">
                 {step.number}
               </div>
               <h3 className="text-lg font-semibold text-slate-800 mb-2">{step.title}</h3>
@@ -223,7 +219,7 @@ export default function TrayPage() {
       {/* ── Features ── */}
       <section className="bg-slate-50 py-16 md:py-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="text-center mb-14" data-aos="fade-up">
+          <div className="text-center mb-14" data-fade>
             <h2 className="h2 text-slate-800 mb-4">Everything your kitchen needs</h2>
             <p className="text-slate-500 text-lg max-w-xl mx-auto">
               Built specifically for restaurants. No complicated settings, no IT support required.
@@ -234,8 +230,7 @@ export default function TrayPage() {
               <div
                 key={f.title}
                 className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6"
-                data-aos="fade-up"
-                data-aos-delay={i * 75}
+                data-fade
               >
                 <div className="text-3xl mb-4">{f.icon}</div>
                 <h3 className="font-semibold text-slate-800 mb-2">{f.title}</h3>
@@ -248,7 +243,7 @@ export default function TrayPage() {
 
       {/* ── Downloads ── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24" id="download">
-        <div className="text-center mb-14" data-aos="fade-up">
+        <div className="text-center mb-14" data-fade>
           <h2 className="h2 text-slate-800 mb-4">Download Tacoza Tray</h2>
           <p className="text-slate-500 text-lg">
             Current version: <span className="font-semibold text-slate-700">v{VERSION}</span>
@@ -259,8 +254,7 @@ export default function TrayPage() {
             <div
               key={platform.platform}
               className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6"
-              data-aos="fade-up"
-              data-aos-delay={i * 100}
+              data-fade
             >
               <div className="flex items-center gap-3 mb-5">
                 <div className="text-slate-700">{platform.icon}</div>
@@ -273,7 +267,7 @@ export default function TrayPage() {
                     href={file.url}
                     className={`flex items-center justify-between w-full px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
                       file.recommended
-                        ? "bg-rose-500 text-white hover:bg-rose-600"
+                        ? "bg-rose-600 text-white hover:bg-rose-600"
                         : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                     }`}
                   >
@@ -289,10 +283,10 @@ export default function TrayPage() {
         </div>
 
         {/* Release notes */}
-        <div className="mt-12 bg-slate-50 rounded-2xl border border-slate-200 p-6 md:p-8" data-aos="fade-up">
+        <div className="mt-12 bg-slate-50 rounded-2xl border border-slate-200 p-6 md:p-8" data-fade>
           <div className="flex items-center justify-between mb-4">
             <h3 className="font-semibold text-slate-800 text-lg">v{VERSION} — Latest Release</h3>
-            <span className="text-xs text-slate-400 bg-white border border-slate-200 rounded-full px-3 py-1">June 2025</span>
+            <span className="text-xs text-slate-600 bg-white border border-slate-200 rounded-full px-3 py-1">June 2025</span>
           </div>
           <ul className="space-y-2">
             {[
@@ -316,7 +310,7 @@ export default function TrayPage() {
       {/* ── FAQ ── */}
       <section className="bg-slate-50 py-16 md:py-24">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <div className="text-center mb-12" data-aos="fade-up">
+          <div className="text-center mb-12" data-fade>
             <h2 className="h2 text-slate-800 mb-4">Frequently asked questions</h2>
             <p className="text-slate-500 text-lg">Everything restaurant owners ask before getting started.</p>
           </div>
@@ -325,8 +319,7 @@ export default function TrayPage() {
               <div
                 key={faq.q}
                 className="bg-white rounded-2xl border border-slate-200 p-6"
-                data-aos="fade-up"
-                data-aos-delay={i * 50}
+                data-fade
               >
                 <h3 className="font-semibold text-slate-800 mb-2">{faq.q}</h3>
                 <p className="text-slate-500 font-[350] text-sm leading-relaxed">{faq.a}</p>
@@ -339,17 +332,17 @@ export default function TrayPage() {
       {/* ── CTA ── */}
       <section className="relative py-16 md:py-24">
         <div
-          className="absolute inset-0 bg-gradient-to-tr from-rose-600 to-rose-500 pointer-events-none"
+          className="absolute inset-0 bg-gradient-to-tr from-rose-700 to-rose-600 pointer-events-none"
           aria-hidden="true"
         />
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 text-center">
-          <h2 className="h2 text-white mb-5" data-aos="fade-up">
+          <h2 className="h2 text-white mb-5" data-fade>
             Ready to stop printing bills manually?
           </h2>
-          <p className="text-rose-100 text-lg mb-8" data-aos="fade-up" data-aos-delay="100">
+          <p className="text-rose-100 text-lg mb-8" data-fade>
             Download Tacoza Tray, add your printer, and bills start printing automatically — today.
           </p>
-          <div className="flex flex-wrap justify-center gap-3" data-aos="fade-up" data-aos-delay="200">
+          <div className="flex flex-wrap justify-center gap-3" data-fade>
             <a
               href={`${GH_RELEASE}/Tacoza-Tray-Setup-${VERSION}.exe`}
               className="btn bg-white text-rose-600 hover:bg-rose-50 shadow-sm inline-flex items-center gap-2"

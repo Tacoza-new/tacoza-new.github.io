@@ -17,7 +17,7 @@ export default function Footer() {
         <Image
           className="max-w-none"
           src={Illustration}
-          alt="Footer illustration"
+          alt=""
         />
       </div>
 
@@ -39,13 +39,13 @@ export default function Footer() {
 
           {/* 2nd block */}
           <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-100 font-bold mb-3">
+            <h2 className="text-sm text-slate-100 font-bold mb-3">
               Essentials
-            </h6>
-            <ul className="text-sm font-[450] space-y-2">
+            </h2>
+            <ul className="text-sm font-[450] space-y-1">
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="/about"
                 >
                   About us
@@ -53,7 +53,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="/contact"
                 >
                   Contact us
@@ -61,7 +61,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="/apply"
                 >
                   Book a demo
@@ -69,7 +69,7 @@ export default function Footer() {
               </li>
               {/* <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Scan and Order
@@ -80,11 +80,11 @@ export default function Footer() {
 
           {/* 3rd block */}
           <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-100 font-bold mb-3">Company</h6>
-            <ul className="text-sm font-[450] space-y-2">
+            <h2 className="text-sm text-slate-100 font-bold mb-3">Company</h2>
+            <ul className="text-sm font-[450] space-y-1">
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="/terms"
                 >
                   Terms & Conditions
@@ -92,7 +92,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="/privacy-policy"
                 >
                   Privacy Policy
@@ -100,7 +100,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="/refund-policy"
                 >
                   Refund Policy
@@ -108,7 +108,7 @@ export default function Footer() {
               </li>
               {/* <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Diversity / Inclusion
@@ -116,7 +116,7 @@ export default function Footer() {
               </li> */}
               {/* <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Sustainability
@@ -127,11 +127,11 @@ export default function Footer() {
 
           {/* 4th block */}
           {/* <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-100 font-bold mb-3">Lifestyle</h6>
-            <ul className="text-sm font-[450] space-y-2">
+            <h2 className="text-sm text-slate-100 font-bold mb-3">Lifestyle</h2>
+            <ul className="text-sm font-[450] space-y-1">
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Careers
@@ -139,7 +139,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Work Culture
@@ -147,7 +147,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Code of Conduct
@@ -158,11 +158,11 @@ export default function Footer() {
 
           {/* 5th block */}
           {/* <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-100 font-bold mb-3">Company</h6>
-            <ul className="text-sm font-[450] space-y-2">
+            <h2 className="text-sm text-slate-100 font-bold mb-3">Company</h2>
+            <ul className="text-sm font-[450] space-y-1">
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="mailto:support@tacoza.com"
                 >
                   Send us an email
@@ -170,7 +170,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Facebook
@@ -178,7 +178,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Twitter
@@ -186,7 +186,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-slate-400 hover:text-rose-500 transition duration-150 ease-in-out"
+                  className="inline-block py-1 text-slate-300 hover:text-rose-400 transition duration-150 ease-in-out"
                   href="#0"
                 >
                   Instagram
@@ -198,17 +198,17 @@ export default function Footer() {
 
         {/* Bottom area */}
         <div className="pb-4 md:pb-8 text-center">
-          <div className="text-xs text-slate-500">
-            Tacoza provides software to restaurants and does not sell or deliver food. For questions about your food or order, please contact the restaurant directly. For help with Tacoza, click{" "}
+          <div className="text-xs text-slate-300">
+            Tacoza provides software to restaurants and does not sell or deliver food. For questions about your food or order, please contact the restaurant directly. For help with Tacoza,{" "}
             <a
               className="font-medium underline hover:text-rose-500 transition duration-150 ease-in-out"
               href="/contact"
             >
-              here
+              contact our support team
             </a>
             .
           </div>
-          <div className="text-xs text-slate-500 mt-2">
+          <div className="text-xs text-slate-300 mt-2">
             Tacoza is a product of {company.legalName}.
           </div>
         </div>

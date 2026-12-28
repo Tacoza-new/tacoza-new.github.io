@@ -58,7 +58,7 @@ export function FeaturesSectionDemo() {
     },
   ];
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4  relative z-10 pb-14 max-w-7xl mx-auto">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 relative z-10 pb-14 max-w-7xl mx-auto">
       {features.map((feature, index) => (
         <Feature key={feature.title} {...feature} index={index} />
       ))}
@@ -80,7 +80,7 @@ const Feature = ({
   return (
     <div
       className={cn(
-        "flex flex-col lg:border-r  py-10 relative group/feature ",
+        "flex flex-col lg:border-r py-5 md:py-8 lg:py-10 relative group/feature ",
         (index === 0 || index === 4) && "lg:border-l ",
         index < 4 && "lg:border-b ",
       )}
@@ -91,14 +91,14 @@ const Feature = ({
       {index >= 4 && (
         <div className="opacity-0 group-hover/feature:opacity-100 transition duration-200 absolute inset-0 h-full w-full bg-gradient-to-b from-rose-100  to-transparent pointer-events-none" />
       )}
-      <div className="mb-4 relative z-10 px-10 text-neutral-600 ">{icon}</div>
-      <div className="text-lg font-bold mb-2 relative z-10 px-10">
+      <div className="mb-2 md:mb-4 relative z-10 px-6 lg:px-10 text-neutral-600 ">{icon}</div>
+      <h3 className="text-lg font-bold mb-2 relative z-10 px-6 lg:px-10">
         <div className="absolute left-0 inset-y-0 h-6 group-hover/feature:h-8 w-1 rounded-tr-full rounded-br-full bg-neutral-300  group-hover/feature:bg-rose-500 transition-all duration-200 origin-center" />
         <span className="group-hover/feature:translate-x-2 transition duration-200 inline-block text-neutral-800 ">
           {title}
         </span>
-      </div>
-      <p className="text-sm text-neutral-600 max-w-xs relative z-10 px-10">
+      </h3>
+      <p className="text-sm text-neutral-600 max-w-xs relative z-10 px-6 lg:px-10">
         {description}
       </p>
     </div>

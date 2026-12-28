@@ -1,46 +1,40 @@
-import Image from "next/image";
+import ResponsiveImage from "@/components/responsive-image";
 
-import Tables from "@/public/images/app/tables.webp";
-import Menu from "@/public/images/app/menu.webp";
-import Orders from "@/public/images/app/orders.webp";
 
 const screens = [
   {
     title: "Tables",
     text: "See which tables are free, which are occupied and what each one owes. Tap a table to open its order.",
-    image: Tables,
+    image: "app/tables",
     alt: "Tacoza tables screen showing free and occupied tables",
   },
   {
     title: "Menu",
     text: "Add items, variants and add-ons, set dine-in and takeaway prices, and mark items out of stock. Import your full menu from a CSV file.",
-    image: Menu,
+    image: "app/menu",
     alt: "Tacoza menu screen listing items, prices and stock",
   },
   {
     title: "Order history",
     text: "Every paid bill in one list. Search it, print it again, or edit and cancel with a PIN.",
-    image: Orders,
+    image: "app/orders",
     alt: "Tacoza orders screen with a list of paid bills and a receipt",
   },
 ];
 
 export default function Section03() {
   return (
-    <section className="mt-12 md:mt-20" data-aos-id-3>
+    <section className="mt-12 md:mt-20">
       <h2
-        className="text-center h1 mb-8"
-        data-aos="fade-up"
-        data-aos-anchor="[data-aos-id-4]"
-        data-aos-delay="100"
+        className="text-center h2 px-4 mb-8" data-fade
       >
         Serving features so fresh,
-        <br /> even your chef will approve!
+        <br className="hidden sm:block" /> even your chef will approve!
       </h2>
       <div className="relative max-w-7xl mx-auto">
         {/* Bg */}
         <div
-          className="absolute inset-0 rounded-tl-[100px] mb-24 md:mb-0 bg-gradient-to-b from-slate-100 pointer-events-none -z-10"
+          className="absolute inset-0 rounded-tl-[60px] md:rounded-tl-[100px] bg-gradient-to-b from-slate-100 pointer-events-none -z-10"
           aria-hidden="true"
         />
 
@@ -57,9 +51,10 @@ export default function Section03() {
                   <h3 className="h3 text-slate-800 mb-3">{screen.title}</h3>
                   <p className="text-lg text-slate-500">{screen.text}</p>
                 </div>
-                <div className="w-full md:w-2/3">
-                  <Image
-                    src={screen.image}
+                <div className="w-full md:w-2/3" data-fade>
+                  <ResponsiveImage
+                    name={screen.image}
+                    sizes="(min-width: 1152px) 700px, (min-width: 768px) 62vw, 92vw"
                     alt={screen.alt}
                     className="w-full h-auto rounded-xl shadow-2xl ring-1 ring-black/10"
                   />

@@ -2,7 +2,7 @@ export default function Faqs() {
   return (
     <section>
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="pb-12 md:pb-20" data-aos="fade-up">
+        <div className="pb-12 md:pb-20">
           {/* Section header */}
           <div className="pb-12">
             <h2 className="h2">FAQs</h2>

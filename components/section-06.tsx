@@ -30,7 +30,7 @@ export default function Section06() {
   }, [])
 
   return (
-    <section className="mt-12 md:mt-20 mb-12" data-aos-id-6>
+    <section className="mt-12 md:mt-20 mb-12">
       <div className="relative max-w-7xl mx-auto">
         {/* Bg */}
         <div
@@ -45,18 +45,15 @@ export default function Section06() {
               {/* Content */}
               <div className="w-[512px] max-w-full shrink-0 md:order-1">
                 {/* Copy */}
-                <h2 className="h2 mb-4" data-aos="fade-up" data-aos-anchor="[data-aos-id-6]" data-aos-delay="100">
+                <h2 className="h2 mb-4">
                 Revolutionize Your Outlet Operations
                 </h2>
-                <p className="text-lg text-slate-500 mb-6" data-aos="fade-up" data-aos-anchor="[data-aos-id-6]" data-aos-delay="200">
+                <p className="text-lg text-slate-500 mb-6">
                 Simplify your restaurant operations and streamline payments with Tacoza's secure compliance card.
                 Our advanced solution offers a range of features designed to meet the unique needs of the food industry.
                 </p>
                 <ul
                   className="inline-flex flex-col text-slate-500 space-y-2.5"
-                  data-aos="fade-up"
-                  data-aos-anchor="[data-aos-id-6]"
-                  data-aos-delay="300"
                 >
                   <li className="flex items-center">
                     <svg className="shrink-0 mr-3" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
@@ -102,7 +99,7 @@ export default function Section06() {
               </div>
 
               {/* Carousel */}
-              <div className="w-full max-w-sm md:max-w-none md:mr-8 mt-12 md:mt-0" data-aos="fade-up" data-aos-anchor="[data-aos-id-6]">
+              <div className="w-full max-w-sm md:max-w-none md:mr-8 mt-12 md:mt-0">
                 <div className="relative max-w-sm mx-auto">
                   <div className="absolute inset-0 mb-10 -mt-14 -mx-14 bg-slate-100 -z-10" aria-hidden="true" />
 

@@ -6,12 +6,12 @@ export default function Cta() {
       {/* Bg */}
       <div className="absolute inset-0 bg-stone-800 -z-10" aria-hidden="true" />
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6" data-aos="fade-up">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6" data-fade>
         <div className="py-12 md:py-20">
           <div className="sm:flex sm:flex-col lg:flex-row justify-between items-center">
             {/* CTA content */}
             <div className="mb-6 lg:mr-16 lg:mb-0 text-center lg:text-left">
-              <p className="text-xl text-rose-500 font-[550] mb-3">
+              <p className="text-xl text-rose-400 font-[550] mb-3">
                 Ready to see it?
               </p>
               <h2 className="h2 text-slate-100">
@@ -24,7 +24,7 @@ export default function Cta() {
               <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4 mb-12 md:mb-0">
                 <div>
                   <Link
-                    className="btn-sm w-full inline-flex items-center text-rose-50 bg-rose-500 hover:bg-rose-600 group shadow-sm"
+                    className="btn-sm w-full inline-flex items-center text-white bg-rose-600 hover:bg-rose-700 group shadow-sm"
                     href="/apply"
                   >
                     Book a demo
@@ -42,7 +42,7 @@ export default function Cta() {
                 </div>
                 <div>
                   <Link
-                    className="btn-sm w-full inline-flex items-center text-white bg-stone-700 hover:bg-stone-800 shadow-sm relative before:absolute before:inset-0 before:bg-rose-400 before:bg-opacity-60 before:-z-10 before:rounded-full"
+                    className="btn-sm w-full inline-flex items-center text-white bg-stone-700 hover:bg-stone-600 shadow-sm"
                     href="/contact"
                   >
                     Contact us
