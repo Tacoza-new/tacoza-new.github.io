@@ -1,3 +1,4 @@
+import { company } from "@/components/company";
 import Link from "next/link";
 import Image from "next/image";
 import Illustration from "@/public/images/footer-illustration.svg";
@@ -206,6 +207,9 @@ export default function Footer() {
               here
             </a>
             .
+          </div>
+          <div className="text-xs text-slate-500 mt-2">
+            Tacoza is a product of {company.legalName}.
           </div>
         </div>
       </div>

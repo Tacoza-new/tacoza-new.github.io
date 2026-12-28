@@ -1,3 +1,5 @@
+import { CompanyDefinition } from "@/components/company";
+
 export const metadata = {
   title: "Privacy Policy - Tacoza",
   description:
@@ -43,6 +45,7 @@ export default function Privacy() {
         </div>
       </section>
       <div className="max-w-6xl mx-auto mb-12 md:mt-12 p-4 sm:px-6">
+        <CompanyDefinition />
         <h1 className="text-2xl font-bold text-slate-800 mb-4">Introduction</h1>{" "}
         <p className="text-slate-500 font-[350]">
           At Tacoza, we are committed to protecting your privacy. This Privacy

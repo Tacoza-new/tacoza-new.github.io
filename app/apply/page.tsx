@@ -1,3 +1,4 @@
+import { company } from '@/components/company'
 import Link from 'next/link'
 import OnboardingForm from '@/components/onboarding-form'
 import Image from 'next/image'
@@ -102,6 +103,10 @@ export default function Apply() {
           </div>
         </section>
       </main>
+
+      <p className="text-xs text-slate-500 text-center px-4 py-6">
+        Tacoza is a product of {company.legalName}.
+      </p>
     </>
   )
 }

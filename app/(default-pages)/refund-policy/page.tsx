@@ -1,3 +1,5 @@
+import { CompanyDefinition } from "@/components/company";
+
 export const metadata = {
   title: "Refund - Tacoza",
   description:
@@ -43,6 +45,7 @@ export default function Refund() {
         </div>
       </section>
       <div className="max-w-6xl mx-auto mb-12 md:mt-12 p-4 sm:px-6">
+        <CompanyDefinition />
         <h1 className="text-2xl font-bold text-slate-800 mb-4">
           1. What This Policy Covers
         </h1>

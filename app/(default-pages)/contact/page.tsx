@@ -1,3 +1,4 @@
+import { company } from "@/components/company";
 import Link from "next/link";
 
 export const metadata = {
@@ -52,7 +53,15 @@ export default function Contact() {
         <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">Phone</h1>{" "}
         <p className="text-slate-500 font-[350]">
           <a href="tel:+919220642750" className="underline hover:text-rose-500">+91-9220642750</a>
-        </p>
+        </p>{" "}
+        <hr className="my-4" /> <h1 className="text-2xl font-bold text-slate-800 mb-4">Registered office</h1>{" "}
+        <address className="not-italic text-slate-500 font-[350]">
+          {company.legalName}
+          {company.address.map((line) => (
+            <span key={line} className="block">{line}</span>
+          ))}
+          <span className="block mt-2">CIN: {company.cin}</span>
+        </address>
       </div>
     </>
   );
