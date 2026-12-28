@@ -4,7 +4,7 @@ import sharp from "sharp";
 import { mkdir } from "node:fs/promises";
 
 const app = ["order", "tables", "payment", "orders", "menu"];
-const photos = { food_courts: "jpg", cloud_kitchen: "png", large_chain: "png", bakery: "jpg" };
+const photos = { fine_dine: "jpg", cloud_kitchen: "png", large_chain: "png", bakery: "jpg" };
 await mkdir("public/images/app", { recursive: true });
 await mkdir("public/images/outlets", { recursive: true });
 
