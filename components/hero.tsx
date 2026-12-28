@@ -17,18 +17,19 @@ export default function Hero() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="pt-28 md:pt-36 lg:pb-20">
           {/* Hero content */}
-          <div className="relative max-w-2xl mx-auto lg:max-w-none text-center lg:text-left lg:grid lg:grid-cols-2 xl:grid-cols-[600px_1fr] lg:gap-8 lg:items-center">
+          <div className="relative max-w-2xl mx-auto lg:max-w-none text-center lg:text-left lg:grid lg:grid-cols-2 xl:grid-cols-[600px_1fr] lg:gap-8 lg:items-start">
             {/* Content */}
             <div>
               {/* Copy */}
               <h1
-                className="h1 lg:text-5xl xl:text-6xl text-white mb-6" data-rise
+                className="h1 lg:text-5xl xl:text-6xl xl:whitespace-nowrap text-white mb-6" data-rise
               >
                 Restaurant operations{" "}
                 <span className="block">
                   <FlipWords words={words} />
                 </span>{" "}
-                enough to drive growth, not complexity.
+                <span className="xl:block">enough to drive growth,</span>{" "}
+                <span className="xl:block">not complexity.</span>
               </h1>
               <p
                 className="text-lg text-white mb-8" data-rise
