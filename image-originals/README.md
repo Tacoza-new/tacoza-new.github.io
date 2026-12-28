@@ -13,6 +13,12 @@ JPEG loses more each time, so always start again from these.
 export, which would undo the compression work and eat into GitHub
 Pages' 100 GB/month bandwidth.
 
+## Sources
+
+- `food_courts.jpg`: "Keruen mall, food court, Astana, 2026", CC0 (no credit
+  needed), from
+  https://commons.wikimedia.org/wiki/File:Keruen_mall,_food_court,_Astana,_2026.jpg
+
 ## Recompressing
 
 `sharp` is already a dependency. The pass that produced the current set

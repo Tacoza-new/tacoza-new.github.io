@@ -13,8 +13,8 @@ const outlets = [
     title: "Food Courts",
     value: "food-courts",
     text: "Speed and efficiency are key in food courts, and Tacoza delivers! With quick order-taking and fast billing, you’ll keep queues short and customers happy.",
-    image: "app/order",
-    alt: "Tacoza order screen for quick counter orders",
+    image: "outlets/food_courts",
+    alt: "People eating at a busy food court",
   },
   {
     title: "Cloud Kitchen",
@@ -42,7 +42,7 @@ const outlets = [
 export function TabsDemo() {
   return (
     <section className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-20">
-      <h2 className="text-2xl md:text-4xl font-bold mb-6">Perfect For Any Restaurant Types</h2>
+      <h2 className="text-2xl md:text-4xl font-bold mb-6">Perfect For Every Type of Restaurant</h2>
       <Tabs
         tabs={outlets.map((o) => ({
           title: o.title,

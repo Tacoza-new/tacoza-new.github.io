@@ -2,7 +2,7 @@ import { cn } from "./lib/utils";
 import {
   IconAdjustmentsBolt,
   IconCloud,
-  IconCurrencyDollar,
+  IconCurrencyRupee,
   IconEaseInOut,
   IconHeart,
   IconHelp,
@@ -28,7 +28,7 @@ export function FeaturesSectionDemo() {
       title: "Takes every payment",
       description:
         "Cash, card and UPI, or a mix of them on one bill.",
-      icon: <IconCurrencyDollar />,
+      icon: <IconCurrencyRupee />,
     },
     {
       title: "Owner dashboard",
