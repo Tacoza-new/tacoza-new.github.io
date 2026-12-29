@@ -51,12 +51,14 @@ export function TabsDemo() {
             <div className="rounded-2xl overflow-hidden p-5 pb-0 sm:p-10 sm:pb-0 text-white bg-gradient-to-br from-rose-600 to-rose-700">
               <h3 className="text-xl font-bold mb-1">{o.title}</h3>
               <p className="mb-6">{o.text}</p>
-              <ResponsiveImage
-                name={o.image}
-                alt={o.alt}
-                sizes="(min-width: 1024px) 900px, 90vw"
-                className="w-full aspect-[2/1] object-cover object-top rounded-t-xl"
-              />
+              <div className="aspect-[2/1] rounded-t-xl overflow-hidden bg-white/10">
+                <ResponsiveImage
+                  name={o.image}
+                  alt={o.alt}
+                  sizes="(min-width: 1024px) 896px, (min-width: 640px) calc(100vw - 128px), calc(100vw - 72px)"
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
             </div>
           ),
         }))}

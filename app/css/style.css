@@ -103,6 +103,11 @@ html {
   grid-area: 1 / 1;
 }
 
+/* A hidden lazy picture is not downloaded; its box keeps the space */
+.tab-card-wait img {
+  display: none;
+}
+
 @media (min-width: 768px) {
   .tab-card {
     transform: translateY(0) scale(calc(1 - var(--depth) * 0.1));

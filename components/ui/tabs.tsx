@@ -7,10 +7,14 @@ export const Tabs = ({ tabs }: { tabs: Tab[] }) => {
   const [active, setActive] = useState(0);
   const [moved, setMoved] = useState(false);
   const [fanned, setFanned] = useState(false);
+  const [wanted, setWanted] = useState([0]); // tabs opened or pointed at, so their pictures may load
   const [pill, setPill] = useState<React.CSSProperties>();
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
 
+  const want = (i: number) => setWanted((w) => (w.includes(i) ? w : [...w, i]));
+
   const select = (i: number) => {
+    want(i);
     setActive(i);
     setMoved(true);
   };
@@ -63,6 +67,7 @@ export const Tabs = ({ tabs }: { tabs: Tab[] }) => {
             aria-controls={`panel-${tab.value}`}
             tabIndex={i === active ? 0 : -1}
             onClick={() => select(i)}
+            onMouseEnter={() => want(i)}
             className={`relative px-4 py-2.5 rounded-full text-sm sm:text-base transition-colors duration-300 ${
               i === active ? `text-white ${pill ? "" : "bg-stone-800"}` : "text-slate-700 ring-1 ring-inset ring-slate-200 md:ring-0 hover:text-black"
             }`}
@@ -81,7 +86,7 @@ export const Tabs = ({ tabs }: { tabs: Tab[] }) => {
               role="tabpanel"
               aria-labelledby={`tab-${tab.value}`}
               aria-hidden={depth !== 0}
-              className={`tab-card ${depth ? "max-md:hidden" : moved ? "tab-card-front" : ""}`}
+              className={`tab-card ${wanted.includes(i) ? "" : "tab-card-wait"} ${depth ? "max-md:hidden" : moved ? "tab-card-front" : ""}`}
               style={{ "--depth": depth, zIndex: tabs.length - depth, opacity: depth < 3 ? 1 : 0 } as React.CSSProperties}
             >
               {tab.content}
